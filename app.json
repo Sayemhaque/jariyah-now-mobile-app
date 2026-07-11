@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Jariyah Now",
+    "slug": "jariyah-now-mobile-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "jariyahnow",
+    "android": {
+      "package": "com.sayemhaque.jariyahnow",
+      "adaptiveIcon": {
+        "backgroundColor": "#EFF5EF"
+      },
+      "permissions": ["INTERNET", "POST_NOTIFICATIONS"]
+    },
+    "plugins": ["expo-audio"],
+    "extra": {
+      "apiBaseUrl": "https://jariyah-now-user-app.vercel.app"
+    }
+  }
+}
